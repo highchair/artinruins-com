@@ -5,9 +5,6 @@
 # yourself editing this file very often, consider using Jekyll's data files
 # feature for the data you need to update frequently.
 #
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-
 # Site settings
 # These are used to personalize your new site. If you look in the HTML files,
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
@@ -28,7 +25,17 @@ destination: _site/
 # Cache-buster for main.css and the JavaScript includes (head.html, scripts.html).
 # Change this value after editing CSS or JS, then rebuild.
 # Exception: all-properties.js busts automatically when the property count changes (site.property.size).
-cachebust: "20261102-1530"
+cachebust: "20261128-1730"
+
+# Map prototype (/map/). Basemap tiles are a Protomaps PMTiles extract.
+# When you regenerate the extract, give it a new dated filename and update this path
+# (the dated name is the cache-buster; .pmtiles files are cached for 1 year).
+map_tiles: "/assets/map/tiles/ri-20261109.pmtiles"
+
+# Area the basemap extract covers, as [west, south, east, north]. Keep it identical to the --bbox
+# used to make the extract (see assets/map/README.md). The map cannot be panned outside this box,
+# and properties located outside it are left off the map.
+map_bounds: [-71.70, 41.44, -71.25, 42.02]
 
 # Build settings
 markdown: kramdown
@@ -37,10 +44,10 @@ kramdown:
   input: GFM
   syntax_highlighter: rouge
 
-
 # permalink: /:categories/:year/:month/:day/:title:output_ext
 permalink: /:categories/:title/
 relative_permalinks: false
+asset_path: "assets/"
 image_path: "assets/img/"
 propimg_path: "https://artinruins.com/property-img/"
 propimg_local: "/property-img/"
@@ -74,13 +81,11 @@ sass:
   sass_dir: _sass
   style: compressed
 
-
 # Plugins and extras
 plugins:
 - jekyll-autoprefixer
 - jekyll-responsive-image
 - jekyll-image-size
-
 
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
@@ -97,10 +102,26 @@ exclude:
   - LICENSE
   - README.md
   - property-img/
+  # Map assets: copied into _site/ once then preserved
+  - assets/map/fonts/
+  - assets/map/sprites/
+  - assets/map/tiles/
 
 # As of Jekyll 4, we may exclude a parent folder but include a child:
 include:
   - property-img/r/
+
+# Files in the build folder (_site/) that Jekyll must never delete when it cleans up.
+# property-img/r/: resized thumbnails written straight to the build folder by jekyll-responsive-image
+#   (save_to_source: false). Keeping them means existing sizes are not regenerated on every build.
+# assets/map/*: excluded from the build above; copy them in once (see assets/map/README.md).
+keep_files:
+  - .git
+  - .svn
+  - property-img/r
+  - assets/map/fonts
+  - assets/map/sprites
+  - assets/map/tiles
 
 # https://github.com/wildlyinaccurate/jekyll-responsive-image
 responsive_image:

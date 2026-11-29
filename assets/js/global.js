@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", function() {
   // because :visited limits what we can do with CSS styling
   // http://joelcalifa.com/blog/revisiting-visited
   localStorage.setItem('visited-' + window.location.pathname, true);
-  var links = document.getElementsByTagName('a');
+  var links = document.getElementsByTagName('a:not(.btn)');
   for ( i=0; i < links.length; i++ ) {
     var link = links[i];
 
@@ -83,12 +83,20 @@ document.addEventListener("DOMContentLoaded", function() {
     goog.style.display = 'none';
   }
 
-  // Insert a new link for the Properties listed by oldest image date page
+  // Insert links next to "All Tags" in the All Architecture submenu
   var alltags = document.getElementById('all-tags');
-  var imgdates = document.createElement('li');
-  imgdates.innerHTML = '<a href="{% link props-by-image-date.html %}">Dates of newest image</a>';
-  if (alltags !== null && alltags !== '') {
-    alltags.parentNode.insertBefore( imgdates, alltags.nextSibling );
+  if (alltags !== null) {
+    var submenu = alltags.parentNode;
+
+    // Properties listed by oldest image date: right after All Tags
+    var imgdates = document.createElement('li');
+    imgdates.innerHTML = '<a href="{% link props-by-image-date.html %}">Dates of oldest image</a>';
+    alltags.after(imgdates);
+  
+    // The full property list: first item in the submenu
+    var proplist = document.createElement('li');
+    proplist.innerHTML = '<a href="{% link all-properties.html %}">All Properties List</a>';
+    submenu.prepend(proplist);
   }
 {% endif %}
 });

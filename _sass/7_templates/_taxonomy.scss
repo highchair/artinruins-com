@@ -70,29 +70,33 @@
   // - - - - -
 
   /* nav */&__sort {
-    background-color: $white;
     display: flex;
     align-items: center;
-    margin: -1rem -1rem 0 -1rem;
-    padding: 1rem;
-    position: sticky;
-      top: 0;
-    z-index: z(skip-link);
 
     .no-js {
       display: none;
     }
 
-    button {
+    .btn {
       margin-left: 0.75rem;
       padding: 0.5rem 1rem;
 
       &.current {
         background-color: palette(gray-200);
+        box-shadow: 2px 2px 0 0 rgba(palette('brand-teal-dark'), 0.75);
         color: palette(gray-900);
+        transform: translate(2px, 2px);
       }
     }
 
+    &--category {
+      background-color: $white;
+      margin: -1rem -1rem 0 -1rem;
+      padding: 1rem;
+      position: sticky;
+        top: 0;
+      z-index: z(skip-link);
+    }
   }
 
   /* li */&__item {

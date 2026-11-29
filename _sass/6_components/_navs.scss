@@ -106,18 +106,15 @@ $text-logo-height: 50px;
   }
 }
 
-header {
+.l__head {
+  background-color: $nav-bg-color;
 
-  &.l__head {
-    background-color: $nav-bg-color;
-
-    @include layout-columns() {
-      background: bottom right no-repeat url('../img/hashes-dteal-bot-right.svg') $nav-bg-color;
-      background-size: $hashes__width $hashes__height;
-    }
+  @include layout-columns() {
+    background: bottom right no-repeat url('../img/hashes-dteal-bot-right.svg') $nav-bg-color;
+    background-size: $hashes__width $hashes__height;
   }
 
-  nav {
+  nav[aria-label='Primary'] {
     @include ff-sans(true);
 
     // Scrollbar stuff for mobile
@@ -196,7 +193,7 @@ header {
         margin-left: - ($nav-h-padding * 0.5);
       }
     }
-  } // end nav
+  } // end nav[aria-label='Primary']
 }
 
 //<nav class="prev-next" aria-label="Property">

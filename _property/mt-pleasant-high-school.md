@@ -22,9 +22,9 @@ NRHP-ref-number:
 added-to-NRHP:
 
 address: '484 Mt Pleasant Ave, Providence RI'
-latitude: '41.8388279'
-longitude: '-71.4542439'
-gmap: "https://www.google.com/maps/place/484+Mt+Pleasant+Ave,+Providence,+RI+02909/@41.8388279,-71.4542439,16z/data=!4m5!3m4!1s0x89e445b64f742e4d:0x3c3d0cffdc64a080!8m2!3d41.8388284!4d-71.451669?entry=ttu"
+latitude: '41.839585'
+longitude: '-71.451925'
+gmap: "https://www.google.com/maps/place/Mt+Pleasant+High+School+(on+Mt+Pleasant)/@41.8395046,-71.4528204,18.83z/data=!4m6!3m5!1s0x89e445b612d2e90d:0xab1ef2616099cee8!8m2!3d41.839785!4d-71.452098!16s%2Fg%2F11c0w3pksm?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
 street: []
 
 meta: ""
@@ -85,7 +85,7 @@ images:
 
 mostrecentimage: 2023-11-01
 
-imagescredit: 'Contribution from the <a href="//provlibdigital.org/islandora/object/islandora%253A4808" target="_blank">Providence Public Library</a>'
+imagescredit: 'Contribution from the <a href="https://provlibdigital.org/islandora/object/islandora%253A4808">Providence Public Library</a>'
 
 #external:
 #  - source: 'Providence Journal (permalink)'
@@ -168,7 +168,7 @@ Completed in 1938 to designs provided by architects at the Office of the Commiss
 
 Under the recommendations of the Facilities Master Plan by DeJONG educational consultants, Mt. Pleasant High School was slated for demolition and replacement by two new schools [in 2006]. Word of this demolition resulted in an outcry from the neighborhood residents. In 2007, PPS included this school on the [Ten Most Endangered Properties List]({% link pps-ten-most-properties.md %}). As of February, 2019, the landmark school continues to serve the community.
 
-— Captured 30 December 2023 from [guide.ppsri.org/property/mount-pleasant-high-school](//guide.ppsri.org/property/mount-pleasant-high-school){:target="_blank"}
+— Captured 30 December 2023 from [guide.ppsri.org/property/mount-pleasant-high-school](https://guide.ppsri.org/property/mount-pleasant-high-school/)
 
 
 ### In the News
@@ -234,6 +234,4 @@ The partial demolition would keep that part of the building intact.
 
 It would also avoid displacing students, as they would be able to remain in the existing structure while a new building is built behind it, then move to the new building while part of the old one is demolished.
 
-—
-
-Russo, Amy. “Rebuild of Mt. Pleasant High School is ruled out - City says renovation would be too costly.” Providence Journal (RI), PFO-Journal ed., sec. News, 9 Sept. 2023, p. A1. NewsBank: America’s News, https://infoweb.newsbank.com/apps/news/openurl?ctx_ver=z39.88-2004&rft_id=info%3Asid/infoweb.newsbank.com&svc_dat=NewsBank&req_dat=D4BD6B42F1AB4706B5E1244D477DEE03&rft_val_format=info%3Aofi/fmt%3Akev%3Amtx%3Actx&rft_dat=document_id%3Anews/193F10EF08977A68. Accessed 30 Dec. 2023.
+— _Russo, Amy. “Rebuild of Mt. Pleasant High School is ruled out - City says renovation would be too costly.” Providence Journal (RI), PFO-Journal ed., sec. News, 9 Sept. 2023, p. A1. NewsBank: America’s News, https://infoweb.newsbank.com/apps/news/openurl?ctx_ver=z39.88-2004&rft_id=info%3Asid/infoweb.newsbank.com&svc_dat=NewsBank&req_dat=D4BD6B42F1AB4706B5E1244D477DEE03&rft_val_format=info%3Aofi/fmt%3Akev%3Amtx%3Actx&rft_dat=document_id%3Anews/193F10EF08977A68. Accessed 30 Dec. 2023._

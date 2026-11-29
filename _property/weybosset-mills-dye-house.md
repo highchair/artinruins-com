@@ -13,7 +13,7 @@ date-added: '2008'
 categories: [ '#NotInRuins' ]
 neighborhoods: [ 'Olneyville/Valley' ]
 town: [ 'Providence, RI' ]
-designers: [ 'Designer Unknown' ]
+designers: []
 people: []
 lists: [ 'Inventory of Historic Engineering & Industrial Sites 1978', 'National Register of Historic Places', 'PPS/RIHPHC Industrial Commercial Buildings Survey', 'Providence Industrial Sites 1981', 'Weybosset Mills Complex' ]
 tags: [ 'American Woolen Company' ]
@@ -22,8 +22,8 @@ NRHP-ref-number: '07001381 (individual)'
 added-to-NRHP: 'January 2008'
 
 address: '46 Dyke St, Providence RI'
-latitude: '41.8151674'
-longitude: '-71.4434729'
+latitude: '41.815522' 
+longitude: '-71.441374'
 gmap: "https://www.google.com/maps/place/46+Dike+St,+Providence,+RI+02909/@41.8151674,-71.4434729,17z/data=!3m1!4b1!4m5!3m4!1s0x89e4459aae564157:0x41103bcd4ed72d64!8m2!3d41.8151674!4d-71.4412842"
 
 meta: ""
@@ -85,7 +85,7 @@ From 2015 until 2019, the Dye House was a studio and home of ceramist J. Schatz.
 
 ### Current Events
 
-The Dye House is currently a [small boutique hotel](https://www.dyehouseri.com) with open concept community space. All of the interior fixtures down to the linens and the ceramics in the studio apartment are created and provided by local artisans within a small radius.
+The Dye House is currently a [small boutique hotel](https://www.dyehouseri.com/) with open concept community space. All of the interior fixtures down to the linens and the ceramics in the studio apartment are created and provided by local artisans within a small radius.
 
 
 ### History

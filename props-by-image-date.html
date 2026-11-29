@@ -1,25 +1,25 @@
 ---
 layout: page
-permalink: property/list-by-newest-image/
+permalink: property/list-by-oldest-image/
 title: "Properties in order of Oldest images"
 meta-title: "Properties in order of Oldest images | ArtInRuins"
 body-class: all-props
 sitemap:
-  lastmod: 2022-02-08
+  lastmod: 2026-11-28
   priority: 0.7
   changefreq: 'monthly'
 ---
 
+{%- assign items = site.property | sort: "mostrecentimage" -%}
+{%- assign now = 'now' | date: "%Y" -%}
+
+<p>Our properties in order by historic name and with the newest image listed — the intent is to find the properties that need updated photos. #ArchiveRI and #UsedToBeThere are skipped.</p>
 <style>
 .difference span {
   line-height: 1;
   padding: 0.125rem 0.5rem;
 }
 </style>
-{%- assign items = site.property | sort: "mostrecentimage" -%}
-{%- assign now = 'now' | date: "%Y" -%}
-
-<p>Our properties in order by historic name and with the newest image listed — the intent is to find the properties that need updated photos. #ArchiveRI and #UsedToBeThere are skipped.</p>
 <section class="js__searchable">
   <ul class="all-props__list u__list__unstyled" role="list">
   {%- for item in items -%}
