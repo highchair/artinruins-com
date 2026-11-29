@@ -1,27 +1,41 @@
 ---
 layout: default
-permalink: property/map/
+permalink: property/
 title: "Property Map"
-meta-title: "Property Map | ArtInRuins"
+meta-title: "All Properties Map | ArtInRuins"
 body-class: map
+# Body class match drives the loading of CSS in head.html and JS in scripts.html
 sitemap:
   exclude: 'yes'
 ---
-{%- comment -%} Prototype. Not linked from navigation yet. {%- endcomment -%}
-<link rel="stylesheet" href="/assets/map/lib/maplibre-gl-6.15.0/maplibre-gl.css">
-<link rel="stylesheet" href="/assets/map/map.css?cb={{ site.cachebust }}">
+
 <main id="content" class="l__content content" aria-label="Content">
   <article class="l__article content__article page" aria-label="Primary">
-    <header class="page__header u__vertical__pt u__gutter__p">
-      <h1 class="content__title page__title">{{ page.title }}</h1>
-      <p>Use the toggles below the map to show or hide categories. Places you can no longer visit — #UsedToBeThere and #ArchiveRI — are hidden until you turn them on. To browse every property as a searchable list, visit <a href="{% link all-properties.html %}">the All Architecture Index</a>.</p>
+    <header>
+      <div class="page__header u__max-width--text u__vertical__pt u__gutter__p">
+        <h1 class="content__title page__title u__mb--0">{{ page.title }}</h1>
+      </div>
     </header>
-    <div class="u__gutter__p u__vertical__pb">
-      <div class="map__wrapper">
-        <div id="js-map" class="map" role="region" aria-label="Map of properties" data-tiles="{{ site.map_tiles }}" data-bounds="{{ site.map_bounds | jsonify }}" data-points="/assets/map/properties.json?cb={{ site.property.size }}"></div>
+    <nav id="sort-buttons" class="u__max-width--text u__gutter__p taxonomy__sort">
+      <span>Switch list:</span>
+      <span class="btn current">Explore the Map</span>
+      <a href="{% link all-properties.html %}" class="btn">Search the List</a>
+    </nav>
+    <div class="page__content u__max-width--text u__vertical__p u__gutter__p rhythm">
+      <p>Use the toggles below the map to show or hide categories. Places you can no longer visit — #UsedToBeThere and #ArchiveRI — are hidden until you turn them on. To search by property name, visit <a href="{% link all-properties.html %}">the Property List</a>.</p>
+      {%- comment -%} Shown by map.js only when the browser can share its location {%- endcomment %}
+      <div class="map__near js-map-near u__max-width--text" hidden>
+        <button type="button" class="map__near__btn js-map-near-btn" disabled><span class="map__near__icon" aria-hidden="true"></span><span class="js-map-near-label">Show places near me</span></button>
+        <p class="map__near__note small">Uses your current device location, which stays in your browser and is not sent to ArtInRuins.</p>
+        <div class="map__near__results js-map-near-results" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <section class="map__wrapper">
+      <div id="js-map" class="map" role="region" aria-label="Map of properties" data-tiles="{{ site.map_tiles }}" data-bounds="{{ site.map_bounds | jsonify }}" data-points="/{{ site.asset_path }}map/properties.json?cb={{ site.property.size }}{{ 'now' | date: '%Y-%m-%d %H:%M:%S' }}"></div>
+      <div class="u__max-width--text u__vertical__p u__gutter__p">
         <fieldset class="map__legend">
           <legend class="map__legend__title map__status" id="js-map-status" role="status"></legend>
-          {%- comment -%} The "checked" attribute sets which categories are visible when the page loads {%- endcomment %}
           <ul class="map__legend__list u__list__unstyled">
             <li><label class="map__toggle"><input type="checkbox" class="map__toggle__input js-map-category" value="#WhatAreTheyBuilding" checked><span class="map__chip" data-category="#WhatAreTheyBuilding"><span class="map__swatch" aria-hidden="true"></span><span class="map__chip__name">#WhatAreTheyBuilding</span><span class="map__count" data-category="#WhatAreTheyBuilding"></span></span></label></li>
             <li><label class="map__toggle"><input type="checkbox" class="map__toggle__input js-map-category" value="#NotInRuins" checked><span class="map__chip" data-category="#NotInRuins"><span class="map__swatch" aria-hidden="true"></span><span class="map__chip__name">#NotInRuins</span><span class="map__count" data-category="#NotInRuins"></span></span></label></li>
@@ -31,17 +45,8 @@ sitemap:
             <li><label class="map__toggle"><input type="checkbox" class="map__toggle__input js-map-category" value="#ArchiveRI"><span class="map__chip" data-category="#ArchiveRI"><span class="map__swatch" aria-hidden="true"></span><span class="map__chip__name">#ArchiveRI</span><span class="map__count" data-category="#ArchiveRI"></span></span></label></li>
           </ul>
         </fieldset>
-        {%- comment -%} Shown by map.js only when the browser can share its location {%- endcomment %}
-        <div class="map__near js-map-near" hidden>
-          <button type="button" class="map__near__btn js-map-near-btn" disabled><span class="map__near__icon" aria-hidden="true"></span><span class="js-map-near-label">Show places near me</span></button>
-          <p class="map__near__note">Uses your location only when you press the button. Your location stays in your browser and is not sent to ArtInRuins.</p>
-          <div class="map__near__results js-map-near-results" aria-live="polite"></div>
-        </div>
       </div>
-    </div>
+    </section>
+
   </article>
 </main>
-
-<script src="/assets/map/lib/pmtiles-4.5.0.js"></script>
-<script src="/assets/map/lib/basemaps-5.7.2.js"></script>
-<script type="module" src="/assets/map/map.js?cb={{ site.cachebust }}"></script>

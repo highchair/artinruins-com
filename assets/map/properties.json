@@ -3,6 +3,8 @@ layout: null
 permalink: assets/map/properties.json
 sitemap:
   exclude: 'yes'
+# Rebuild this file on every incremental build as it loops over every property.
+regenerate: true
 ---
 {%- comment -%}
   GeoJSON for /map/: every Property with valid coordinates.

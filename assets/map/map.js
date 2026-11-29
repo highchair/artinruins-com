@@ -117,7 +117,7 @@ if (el && window.pmtiles && window.basemaps) {
   const map = new maplibregl.Map({
     container: el,
     center: [-71.4128, 41.8240], // Downtown Providence
-    zoom: 12.5,
+    zoom: 13,
     minZoom: 8,
     maxZoom: 18,
     maxBounds: maxBounds,
@@ -155,7 +155,8 @@ if (el && window.pmtiles && window.basemaps) {
   map.on('load', async function () {
     let data;
     try {
-      const res = await fetch(el.dataset.points);
+      // no-cache: always check with the server, so edited coordinates show up on a normal reload
+      const res = await fetch(el.dataset.points, { cache: 'no-cache' });
       data = await res.json();
     } catch (err) {
       setStatus('Property locations could not be loaded.');
@@ -221,7 +222,7 @@ if (el && window.pmtiles && window.basemaps) {
         nearResults.textContent = '';
         const title = document.createElement('h2');
         title.className = 'map__near__title';
-        title.textContent = 'Closest places to you';
+        title.textContent = 'Places closest to me';
         const list = document.createElement('ol');
         list.className = 'map__near__list';
         nearest.forEach(function (n) {
