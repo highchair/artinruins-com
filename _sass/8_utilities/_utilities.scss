@@ -17,7 +17,7 @@
   // Max width
   &__max-width {
     &--text {
-      margin: 0 auto;
+      margin-inline: auto;
       max-width: $max-width__text;
     }
     &--container {
