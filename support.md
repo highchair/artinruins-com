@@ -6,7 +6,7 @@ title: "Help Support ArtInRuins"
 meta-title: "Help Support A.I.R. | ArtInRuins"
 body-class: support
 sitemap:
-  lastmod: 2021-09-02
+  lastmod: 2026-11-28
   priority: 0.6
   changefreq: 'yearly'
 ---
@@ -20,7 +20,7 @@ ArtInRuins is a labor of love. We are not a huge organization, we are not a gian
 
 {% include paypal.html %}
 
-**If money were no object we wouldn’t be asking for it**{: .u__text__sans--bold.u__color__primary }. Far from being compensated for our time, our only wish is that <abbr title="ArtInRuins">A.I.R.</abbr> could sustain itself and it’s yearly expenses — domain name ownership and server/hosting fees (around $60 per year). Here’s where you come in: if you like what you see, and you have an extra few bucks, send them our way. _Why?_ Do it for the joy of helping your fellow history nerds and because it makes you feel good. Any amount helps out, and thanks. 
+**If money were no object we wouldn’t be asking for it**{: .u__text__sans--bold.u__color__primary }. Far from being compensated for our time, our only wish is that <abbr title="ArtInRuins">A.I.R.</abbr> could sustain itself and it’s yearly expenses — domain name ownership and server/hosting fees (around $60 per year). Here’s where you come in: if you like what you see, and you have an extra few bucks, send them our way. _Why?_ Do it for the joy of helping your fellow history nerds and because it makes you feel good. Any amount helps out, and thanks.
 
 _Note:_ AIR is not – nor can we afford to become – a registered 501c3 non-profit. Please remember that your contribution is not tax-deductible, but our love will keep you warm at night. 
 
@@ -35,7 +35,7 @@ Help us grow ArtInRuins and our collection of buildings. Contribute your experti
 
 #### To Do Items
 
-We have [a list of properties that need updated images](/property/list-by-newest-image/)! Tackle the ones towards the top of the list first so we don’t have any property still standing with images more than 10 years old, and thanks! 
+We have [a list of properties that need updated images]({% link props-by-image-date.html %})! Tackle the ones towards the top of the list first so we don’t have any property still standing with images more than 10 years old, and thanks!
 
 We also have a [**To Do list** of items to research or update]({% link to-do-list.md %}).
 

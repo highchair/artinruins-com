@@ -25,13 +25,9 @@ This statement of privacy applies to ArtInRuins.com (ArtInRuins) and governs dat
 
 ## Collection of your personal information
 
-ArtInRuins uses the Google Analytics service to collect anonymous demographic information, which is not unique to you, such as your:
+ArtInRuins does not use Google Analytics to collect any behavioral or personally anonymous information. The map of properties allows a user to opt-in to browser or device location settings, which are not stored or sent to ArtInRuins at any time.
 
-+ Age
-+ Gender
-+ Interests as they are available in your Google profile
-
-ArtInRuins does not collect information unique to you unless supplied by you directly through our property anecdote email form. Directly disclosed personally identifiable information or personally sensitive data may be collected and used by others.
+ArtInRuins does not collect information unique to you unless intentionally shared by you directly through our property anecdote email form. Directly disclosed personally identifiable information or personally sensitive data may be collected and used by others when supplied.
 
 ## Sharing information with third parties
 
@@ -41,23 +37,23 @@ ArtInRuins may disclose your personal information, without notice, if required b
 
 ### The Use of Adobe Fonts
 
-ArtInRuins leverages the Adobe fonts service ([fonts.adobe.com](https://fonts.adobe.com/)) to host the beautiful fonts that we use. The Adobe web service **does not** collect user-identifiable information like IP address or location. More information about what information Adobe collects and stores can be found at [adobe.com/privacy/policies/adobe-fonts](https://www.adobe.com/privacy/policies/adobe-fonts.html).
+ArtInRuins leverages the Adobe fonts service ([fonts.adobe.com](https://fonts.adobe.com/)) to host the fonts that we use. The Adobe web service **does not** collect user-identifiable information like IP address or location. More information about what information Adobe collects and stores can be found at [adobe.com/privacy/policies/adobe-fonts](https://www.adobe.com/privacy/policies/adobe-fonts.html).
 
 ## Tracking user behavior
 
-ArtInRuins may keep track of the websites and pages our users visit within ArtInRuins.com in order to determine what properties are the most popular. This data IS NOT used for advertising content or services to our visitors.
+ArtInRuins may keep track of the websites and pages our users visit within ArtInRuins.com in order to determine what properties are the most popular. This data IS NOT used for advertising content or services to our visitors. The data is collected via a privacy-first cookie-less service, [Cabin Analytics](https://withcabin.com/).
 
 ## Automatically collected information
 
-Information about your computer hardware and software may be automatically collected by ArtInRuins and Google Analytics. This information can include: your IP address, browser type, domain names, access times, and referring website addresses. This information is used to maintain quality of the service, and to provide general statistics regarding use of the ArtInRuins website.
+Information about your computer hardware and software may be automatically collected by ArtInRuins. This information can include: your IP address, browser type, domain names, access times, and referring website addresses. This information is used to maintain quality of the service, and to provide general statistics regarding use of the ArtInRuins website.
 
 ## Use of cookies
 
 The ArtInRuins website may use “cookies” to help personalize the online experience. A cookie is a text file that is placed on your hard disk by a web page server. Cookies cannot be used to run programs or deliver viruses to your computer. Cookies are uniquely assigned to you, and can only be read by a web server in the domain that issued the cookie to you.
 
-One of the primary purposes of cookies is to provide a convenience feature to save you time. The purpose of a cookie is to tell the Web server that you have returned to a specific page. ArtInRuins offers no user account feature, no user log in, and no payment options — therefore, the cookies we use are for opting into or out of analytical tracking.
+One of the primary purposes of cookies is to provide a convenience feature to save you time. The purpose of a cookie is to tell the Web server that you have returned to a specific page. ArtInRuins offers no user account feature, no user log in, and no payment options — therefore, the cookies we use are for service personalization and are opt-in only.
 
-You have the ability to accept or decline cookies. If you choose to decline cookies, your experience with ArtInRuins WILL NOT be compromised.
+You have the ability to accept or decline cookies. If you choose to decline cookies, your experience with ArtInRuins WILL NOT be degraded.
 
 ## Links
 
@@ -95,4 +91,4 @@ ArtInRuins welcomes your questions or comments regarding this statement of priva
 
 ***
 
-Effective as of August 21, 2020. Updated January 31, 2022.
+Effective as of August 21, 2020. Updated November 28, 2026.

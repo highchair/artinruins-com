@@ -2,11 +2,11 @@
 layout: page
 type: page
 permalink: air-to-do-list/
-title: "Things we could use help with"
+title: "Help ArtInRuins"
 meta-title: "Research & Photographs To Do List | ArtInRuins"
 body-class:
 sitemap:
-  lastmod: 2026-10-01
+  lastmod: 2026-11-28
   priority: 0.5
   changefreq: 'monthly'
 ---
@@ -18,7 +18,7 @@ We have quite a few ideas and topics of interest at ArtInRuins but only so much 
 
 ### Properties tagged with “Needs History”
 
-Our [Needs History]({% link tag/needs-history.html %}) tag highlights properties that are short on historic documentation and research. 
+Our [Needs History]({% link tag/needs-history.html %}) tag highlights properties that are short on historic documentation and research.
 
 
 ### Add Block Island’s Harborside Inn and it history
@@ -36,7 +36,7 @@ A fire gutted the building in August, 2023, and it was demolished as a total los
 https://www.providencejournal.com/article/20140327/OPINION/303279890
 {% endcomment %}
 
-Mr. Brussat was the Providence Journal’s architecture critic for decades and [he still maintains a blog](https://architecturehereandthere.com/?. We have [a list page of Mr. Brussat’s 10 Best Lost buildings]({% link list/brussat-s-10-best-lost-buildings.html %}) but would need help completing the missing properties. The missing properties are: 
+Mr. Brussat was the Providence Journal’s architecture critic for decades and [he still maintains a blog](https://architecturehereandthere.com/?. We have [a list page of Mr. Brussat’s 10 Best Lost buildings]({% link list/brussat-s-10-best-lost-buildings.html %}) but would need help completing the missing properties. The missing properties are:
 
 + The Outlet Company
 + The third Howard Building (1859, James Bucklin)
@@ -96,6 +96,7 @@ Built 1876, designed by James Bucklin. Demolished ??. Not many photos are availa
 
 **You don’t have to be a historian or photographer to contribute!** We have some ideas about to improve the functionality of the site as well. [The site is in a public Github repository](https://github.com/highchair/artinruins-com/) and it is built with Jekyll, SASS for CSS, and vanilla Javascript.
 
+Our next project is to add a non-Google-based search, preferably one of the static Jekyll plugins or a JS-based search framework.
 
 {% comment %}
 
