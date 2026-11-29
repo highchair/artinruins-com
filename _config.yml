@@ -25,7 +25,7 @@ destination: _site/
 # Cache-buster for main.css and the JavaScript includes (head.html, scripts.html).
 # Change this value after editing CSS or JS, then rebuild.
 # Exception: all-properties.js busts automatically when the property count changes (site.property.size).
-cachebust: "20261102-1530"
+cachebust: "20261128-1730"
 
 # Map prototype (/map/). Basemap tiles are a Protomaps PMTiles extract.
 # When you regenerate the extract, give it a new dated filename and update this path
@@ -44,10 +44,10 @@ kramdown:
   input: GFM
   syntax_highlighter: rouge
 
-
 # permalink: /:categories/:year/:month/:day/:title:output_ext
 permalink: /:categories/:title/
 relative_permalinks: false
+asset_path: "assets/"
 image_path: "assets/img/"
 propimg_path: "https://artinruins.com/property-img/"
 propimg_local: "/property-img/"
@@ -81,13 +81,11 @@ sass:
   sass_dir: _sass
   style: compressed
 
-
 # Plugins and extras
 plugins:
 - jekyll-autoprefixer
 - jekyll-responsive-image
 - jekyll-image-size
-
 
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
@@ -104,7 +102,7 @@ exclude:
   - LICENSE
   - README.md
   - property-img/
-  # Map assets: copied into _site/ once by hand, then preserved by keep_files below
+  # Map assets: copied into _site/ once then preserved
   - assets/map/fonts/
   - assets/map/sprites/
   - assets/map/tiles/

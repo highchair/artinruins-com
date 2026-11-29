@@ -12,7 +12,7 @@ redeveloped:
 units:
 decade: '1910-1919'
 date-added: '2023'
-categories: [ '#NotInRuins', '#UrbanDecay', '#DemolitionAlert' ]
+categories: [ '#NotInRuins' ]
 neighborhoods: [ 'West Side' ]
 town: [ 'Providence, RI' ]
 designers: []
@@ -107,7 +107,7 @@ The concept is fine but the execution seems strange. The design is slightly inco
 
 ### Current Events
 
-No word as to when leasing will be available. We only hope that these are very affordable rents and the owner is not trying to create “luxury” in such a mixed commercial and residential location.
+**2025**: No word as to when leasing will be available. We only hope that these are very affordable rents and the owner is not trying to create “luxury” in such a mixed commercial and residential location.
 
 
 ### History
