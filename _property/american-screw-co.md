@@ -122,6 +122,10 @@ images:
     sizes: '1440, 900'
 
 imagescredit: 'Contributions from the National Register nomination forms, photos by Laurence Tilley; <a href="https://provlibdigital.org/islandora/object/islandora%3A26598">Aerial</a>, <a href="https://provlibdigital.org/islandora/object/islandora%3A276">Mill Photo</a>, and <a href="https://provlibdigital.org/islandora/object/islandora%3A5298">John Hutchins Cady</a>, from Providence Public Library; <a href="https://digitalcommons.ric.edu/smolski_images/61">Chet Smolski</a>; <a href="https://commons.wikimedia.org/wiki/File:American_Screw_Company_(exterior),_Providence.jpg">B. M. Zuckerman collection at Wikipedia</a>; and Architectural drawing by Karen Noel.'
+
+#external:
+#  - source:
+#    url:
 ---
 
 ### Reason for Demolition
@@ -143,6 +147,10 @@ The area where these structures once were are surface parking and partially a th
 
 
 ### History
+
+#### Additional Links and Sources
+
++  [Antique Advertisements: American Screw Co. brand](https://antiqueadvertisements.com/brands/american-screw/) — Three advertisements (so far, in late 2026) for American screw Company products
 
 #### Company
 
