@@ -25,15 +25,15 @@ redirect 301 /contact.php                      https://artinruins.com/
 
 redirect 301 /merch/index.php                  https://artinruins.com/support/
 
-redirect 301 /stories/index.php                https://artinruins.com/
 redirect 301 /stories/sounds.php               https://artinruins.com/
 redirect 301 /stories/rumors_archive.php       https://artinruins.com/
 redirect 301 /stories/rumors_archive2007.php   https://artinruins.com/
 redirect 301 /stories/rumors_archive2008.php   https://artinruins.com/
-redirect 301 /stories/essays/index.php         https://artinruins.com/
+RedirectMatch 301 /stories/*                   https://artinruins.com/category/essays/
 
 RedirectMatch 301 ^/interviews/.*$             https://artinruins.com/
 
+# Don't turn these into a wildcard as we use the /links/ address
 redirect 301 /links/advocacy.php               https://artinruins.com/links/
 redirect 301 /links/arts.php                   https://artinruins.com/links/
 redirect 301 /links/beyond.php                 https://artinruins.com/links/
@@ -47,6 +47,8 @@ RedirectMatch 301 ^/arch/saved/provworst(/.*)?$              https://artinruins.
 RedirectMatch 301 ^/arch/redevelop/mason(/.*)?$              https://artinruins.com/property/masonic-temple-pvd/
 RedirectMatch 301 ^/arch/stillinuse/unionstation(/.*)?$      https://artinruins.com/property/union-station/
 RedirectMatch 301 ^/arch/historical/postcards(/.*)?$         https://artinruins.com/property/postcards-pvd/
+
+RedirectMatch 301 /arch/*                      https://artinruins.com/property/list-all/
 
 # Cache rules from https://gist.github.com/esedic/4d1f230e94e3309f36cec3eb1a6bc812
 ## BEGIN EXPIRES CACHING ##
