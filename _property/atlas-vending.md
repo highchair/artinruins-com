@@ -84,7 +84,7 @@ A domain name is listed as AtlasVendingInc.com yet the site seems to be offline.
 
 ### History
 
-_From the PPS/RIHPHC Providence Architecture Guide, 2003, by Wm. MacKenzie Woodward_
+_From the “Industrial Sites and Commercial Buildings Survey (ICBS)” by PPS and RIHPHC, 2001-2002_
 
 An altered two-story, brick-faced, concrete block building with four projecting brick piers articulating each bay on the façade. Geometric detailing in the form of rectangular cartouches and lozenges in concrete embellish the building’s facade. These decorations give the building a slight hint of Art Deco styling. Side elevations are covered in vinyl siding at the second story level. The building’s primary entrance is offset on the façade and features a replacement metal-and-glass door. Large window openings on the first floor of the façade have been filled in, leaving only narrow, vertical fixed windows ([see 2002 photo](#photo-atlas-vending-jh-2002-06-01)). Remaining fenestration includes single, 1/1 sash and fixed sash on the north elevation. Windows on the south elevation have been bricked in. A one-story, flat-roof, concrete block addition projects from the rear of the building.
 
@@ -92,7 +92,7 @@ Like the structure at 851 North Main Street, this building appears to have been 
 
 #### Maps
 
-Unlike the 2003 history, we found a 1921–1951 Sanborn Map to show “Armory Garage” at this location, capacity of 30 cars.[^2] The number 1106 address has not changed since then. The 1955 map corroborates the history above, with a label of “Auto Wheels Sales & Service.”[^3] The color of the building changes, though, indicating either a correction or a change in the construction materials.
+Unlike the 2002 history, we found a 1921–1951 Sanborn Map to show “Armory Garage” at this location, capacity of 30 cars.[^2] The number 1106 address has not changed since then. The 1955 map corroborates the history above, with a label of “Auto Wheels Sales & Service.”[^3] The color of the building changes, though, indicating either a correction or a change in the construction materials.
 
 [^2]: [1921–1951 Sanborn Insurance Map, Volume 2, Plate 87](http://hdl.loc.gov/loc.gmd/g3774pm.g3774pm_g08099195102) (page 98). Library of Congress, Maps Division.
 

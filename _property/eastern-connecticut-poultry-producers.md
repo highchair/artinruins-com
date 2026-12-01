@@ -25,9 +25,9 @@ NRHP-ref-number:
 added-to-NRHP:
 
 address: '257 Jewett St, Providence RI (or 428 Orms St)'
-latitude: ''
-longitude: ''
-gmap: ""
+latitude: '41.832706'
+longitude: '-71.426616'
+gmap: "https://www.google.com/maps/place/257+Jewett+St,+Providence,+RI+02908/@41.8327665,-71.4272151,98m/data=!3m1!1e3!4m6!3m5!1s0x89e4450635ee1f5f:0xc630bf03cea3ec70!8m2!3d41.832706!4d-71.426616!16s%2Fg%2F11b8vfy9nt?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
 street: [ 'Jewett St' ]
 street-number: 257
 

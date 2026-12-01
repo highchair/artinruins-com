@@ -91,9 +91,9 @@ It looks like work is underway to secure the building from water damage along th
 
 ### History
 
-_From the PPS/RIHPHC Providence Architecture Guide, 2003, by Wm. MacKenzie Woodward_
+_From the PPS/AIAri Guide to Providence Architecture, 2003, by Wm. MacKenzie Woodward_
 
-(Excerpt) These two technically Italianate houses by the same architect, Alpheus C. Morse, built contemporaneously across the street from each other, show the usual approach to the street’s topography. The rectory (144 Benefit), on the west side of the street, is entered at ground level where there is a fully exposed basement in the rear […] Gothic architecture was most closely associated with churches in the mid-nineteenth century, so the rectory’s Tudoresque hood molds over the windows minimally allude to the occupation of the occupant.
+(Excerpt from page 38) These two technically Italianate houses by the same architect, Alpheus C. Morse, built contemporaneously across the street from each other, show the usual approach to the street’s topography. The rectory (144 Benefit), on the west side of the street, is entered at ground level where there is a fully exposed basement in the rear […] Gothic architecture was most closely associated with churches in the mid-nineteenth century, so the rectory’s Tudoresque hood molds over the windows minimally allude to the occupation of the occupant.
 
 ***
 

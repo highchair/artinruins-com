@@ -94,7 +94,7 @@ Though previously used for office space on the upper floors and retail on the gr
 
 ***
 
-_From the PPS/AIAri Providence Architecture Guide, 2003, by Wm. MacKenzie Woodward_
+_From the PPS/AIAri Guide to Providence Architecture, 2003, by Wm. MacKenzie Woodward_
 
 Small-scale, low-rise buildings like this charming example by architect Charles P. Hartshorn rarely survive in bustling central business districts. Exceptionally shallow and wide buildings like this were never common in Downtown Providence, but the others have long since vanished as the small lots originally laid out here, when this was principally a mixed-use/residential neighborhood, were merged to form larger parcels for commercial development.
 
